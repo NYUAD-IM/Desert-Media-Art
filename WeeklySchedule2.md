@@ -502,7 +502,7 @@ For full details see [DMA Field Trips Doc](https://docs.google.com/document/d/1r
 
 ## Week 13.1
 - Asynchronous / NO class in lab - Rest day after field installation
-- **Note:** homework for Wednesday!
+- Mang is available for consultation in IM Lab
 
 ### Project Production Documentation
 Document your project production on the class blog. Include the following:
@@ -524,23 +524,29 @@ Total / 30 points = 15% of final grade
 
 ### Homework – Week 13.1
 
-Due before start of next class
-- **Post** your Project Production documentation to the class blog
+Due before start of next class (Monday Dec 7)
+- **Update** your final project name in [Project Spreadsheet](https://docs.google.com/spreadsheets/d/1iJNpbhqkyNb6HogYLb8mV5AxyQxO05a-2gKaVRbXwR4/edit?usp=sharing)
+- **Create** a "final" draft of your video
+- **Post** a link to your  to the class blog
+- You will receive feedback on Monday Dec 7 on your video, to incorporate for the "final final" version due noon Wednesday Dec 9
 - Think about your IM Show installation - you will need to create a sketch / floor plan in next class
- 
-## Week 13.2
+- **Book** any required equipment for your final installation using Connect2
+    - Mang is requested a large TV for each group
+    - Mang is requesting plinths and tables for your projects
+    - You are responsible for booking additional equipment such as speakers using Connect 2
+- Have a nice National Day!
+
+## Week 14.1
 - Field Work Debrief
 - Discussion on presenting Desert Media Art indoors
-- Final project names in [Project Spreadsheet](https://docs.google.com/spreadsheets/d/1iJNpbhqkyNb6HogYLb8mV5AxyQxO05a-2gKaVRbXwR4/edit?usp=sharing)
+
 - IM Show installations
     - Plan final installation
     - Make final installation floor plan
  
-- Documentation Video check-in
+- Documentation Video film festival / review
 
-### Homework – Week 13.2
-
-Due today (Nov 26)
+### Homework – Week 14.1
 
 - **Plan** on your Final Installation
   - **Make sketches**  of the installation
@@ -551,21 +557,13 @@ Due today (Nov 26)
   - **Check out** requested equipment for your Final Installation in [Projects Spreadsheet](https://docs.google.com/spreadsheets/d/1iJNpbhqkyNb6HogYLb8mV5AxyQxO05a-2gKaVRbXwR4/edit?usp=sharing)
     - Book equipment in Connect2
     - Coordinate with Scene Shop if you want to build a sandbox there
-
-- Update [Project Spreadsheet](https://docs.google.com/spreadsheets/d/1iJNpbhqkyNb6HogYLb8mV5AxyQxO05a-2gKaVRbXwR4/edit?usp=sharing) with final project name
    
 Due before next class
 - **Book** any required equipment for your final installation using Connect2
-- **Plan** for setting up your project in the Black Box (Dec 8)
+- **Plan** for setting up your project in the Black Box (Dec 13)
   - Make any last arrangements for equipment, etc.
----
 
-## Week 14.1
-- Final installation and video preparation
-
-### Homework – Week 14.1
-
-Due before start of next class
+- **Finish** your Project Production documentation blog post
 - **Finish** your Documentation Video
 - **Finish** the webpage for your project on the class Wordpress
     - Written for someone seeing the project for the first time
@@ -573,8 +571,8 @@ Due before start of next class
         - Wordpress -> Pages -> Edit page
     - Embed your project video
     - See existing projects for examples
-- **Prepare** to present your project web page and video in class (Dec 1)
-- **Make** sure everything is ready for setup in the Black Box on Monday
+- **Prepare** to present your project web page in class (Dec 9)
+- **Make** sure everything is ready for setup in the Black Box on Sunday
 
 ## Week 14.2
 - Final Presentations / DMA Film Festival
@@ -582,29 +580,30 @@ Due before start of next class
 - Review project web pages
 - Preparation for IM End of Semester Show
 - Course review
-    - Please complete [DMA Course Feedback Questionnaire](https://go.blueja.io/zttu5yWR9kqxKzdMpego-g)
+    - Please complete [DMA Course Feedback Questionnaire]() - TBD
 
 
 ---
-## Week 15.1
-- **TBD** 12:45pm - 2:00pm - **Meet in the Black Box with all your gear**
-- Set up for IM Show
-    - Bring all your equipment etc to the Black Box for 12:45pm sharp
-    - Set up until 2:00pm
+## Week 14.3
+Sunday Dec 13 - Class meets on Wednesday schedule 12:45pm-3:25pm
+- **Mandatory attendance**
+- Set up your installation in the Black Box
+- Meet in Black Box at 12:45pm
+- Can leave once installation is complete, up and running, and checked by Mang
 
-### Homework - Week 15.1
+### Homework - Week 14.3
 - **Complete** your installation setup
-- **Have** your installation up and running by Tuesday 4:30pm (show opens at 5pm)
+- **Have** your installation up and running by Monday 4:30pm (show opens at 5pm)
 - **Be ready** to give a short (5-8 minute) tour of your installation
   - Mang will assess as you give visitors a tour of your installation
 - **Take** installation photos / video of your installation during the show
 - **Update** your project web page with two photos of your installation during the show
 
-## Week 15.2 IM Show
-Monday December 14, time TBC
-
+## Week 15.1 IM Show
+Monday December 14 5-7pm
 - **Exhibit** your project in the IM End of Semester Show
 - **Take** photos / video of your installation in the show
+- **Give** tours of your installation with Mang present to assess
 - **Deinstall** your work at end of show
 - **Update** your blog post with the documentation of your installation (due end of day Friday, Dec 12 - no extension possible)
 
