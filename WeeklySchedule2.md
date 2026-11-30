@@ -504,23 +504,20 @@ For full details see [DMA Field Trips Doc](https://docs.google.com/document/d/1r
 - Asynchronous / NO class in lab - Rest day after field installation
 - Mang is available for consultation in IM Lab
 
-### Project Production Documentation
-Document your project production on the class blog. Include the following:
-
--   2-3 paragraphs explaining the technical aspects of how your project works
--   What are the inputs (e.g. sensors) and outputs?
--   How does the interaction work?
--   Your source code included in the page or as a link to your code on GitHub
--   Links to your 2D and 3D designs
--   2-3 pictures that show technical details of your project
--   Your written content must be included in the post (e.g. no links to Google Docs)
-
-Rubric:
--   Code quality - 10 points
--   Design and Fabrication - 10 points
--   Interaction Design - 10 points
-
-Total / 30 points = 15% of final grade
+Due dates overview:
+- Monday Dec 7
+    - "Final" draft of documentation video
+- Wednesday Dec 9
+    - Project Production blog post (technical details of project implementation
+    - Documentation video
+    - Project web page (everything other than show installation pictures)
+- Sunday Dec 13 (Wednesday class)
+    - Final installation setup
+- Monday Dec 14 (Thursday classes)
+    - IM SHOW
+      - Installation up and running no later than 4:30pm
+- Wednesday Dec 16
+    - Project web page (update with show installation pictures)  
 
 ### Homework – Week 13.1
 
