@@ -506,10 +506,10 @@ For full details see [DMA Field Trips Doc](https://docs.google.com/document/d/1r
 
 Due dates overview:
 - Monday Dec 7
-    - "Final" draft of documentation video
+    - "Final" draft of documentation video - post to blog
 - Wednesday Dec 9
-    - Project Production blog post (technical details of project implementation
-    - Documentation video
+    - Project Production blog post (technical details of project implementation)
+    - Documentation video (update blog post)
     - Project web page (everything other than show installation pictures)
 - Sunday Dec 13 (Wednesday class)
     - Final installation setup
