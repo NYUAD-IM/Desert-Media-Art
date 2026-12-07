@@ -702,7 +702,7 @@ General feedback
 - Idea Lab
     - Opening remarks
     - Share project ideas (come to front of class and share idea)
-    - [DMA 2026 Project Ideas / Groups](https://docs.google.com/spreadsheets/d/1fqQI4Pi4713ZpCnt4C7BXbn41utV5XvfJN5vrJkluLg/edit?usp=sharing)
+    - [DMA 2026 Project Ideas](https://docs.google.com/spreadsheets/d/1fqQI4Pi4713ZpCnt4C7BXbn41utV5XvfJN5vrJkluLg/edit?usp=sharing)
 
 ### Homework – Week 7.2
 
@@ -710,6 +710,7 @@ Due before start of next class
 
 - Think about your final project
     - Start making groups
+    - [Desert Media Art Projects](https://docs.google.com/spreadsheets/d/1iJNpbhqkyNb6HogYLb8mV5AxyQxO05a-2gKaVRbXwR4/edit?usp=sharing)
 - Spend time outside and look through the lens of Desert Media Art
 - Pay attention to how the light changes during the day and imagine your project at different times based on the sun
     - [Abu Dhabi Sunset and Sunrise Times](https://www.timeanddate.com/sun/united-arab-emirates/abu-dhabi)
