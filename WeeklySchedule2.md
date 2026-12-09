@@ -578,7 +578,7 @@ Due before next class
 - Review project web pages
 - Preparation for IM End of Semester Show
 - Course review
-    - Please complete [DMA Course Feedback Questionnaire]() - TBD
+    - Please complete [DMA Course Feedback Questionnaire](https://go.blueja.io/f0jXQOUBKkyP8b55eZOFTw)
 
 
 ---
